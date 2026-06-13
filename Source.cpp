@@ -535,7 +535,7 @@ public:
 		sprite.setPosition(x, y);
 	}
 };
-
+// commit для проверки
 
 int main()
 {
